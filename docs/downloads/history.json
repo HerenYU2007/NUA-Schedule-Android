@@ -3,7 +3,7 @@
   "repository": "HerenYU2007/NUA-Schedule-Android",
   "timezone": "Asia/Shanghai",
   "startedAt": "2026-10-14T15:49:55.069Z",
-  "updatedAt": "2026-12-26T17:47:35.289Z",
+  "updatedAt": "2026-12-27T18:39:58.775Z",
   "assets": [
     {
       "id": 640447553,
@@ -563,6 +563,13 @@
       "currentTotal": 80,
       "currentAssets": 8,
       "sampledAt": "2026-12-26T17:47:35.289Z"
+    },
+    {
+      "date": "2026-12-28",
+      "total": 80,
+      "currentTotal": 80,
+      "currentAssets": 8,
+      "sampledAt": "2026-12-27T18:39:58.775Z"
     }
   ]
 }
